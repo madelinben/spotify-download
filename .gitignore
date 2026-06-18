@@ -1,0 +1,57 @@
+# --- Secrets & session material (never commit) ---
+.env
+.env.local
+.env.*.local
+.env.backup
+*.pem
+secrets/
+
+# Spotify OAuth token cache (Spotipy)
+.cache
+.cache-*
+
+# YouTube / yt-dlp session cookies (account-linked)
+www.youtube.com_cookies.txt
+cookies.txt
+*_cookies.txt
+cookies*.txt
+
+# --- Generated library state & media (local only) ---
+data/*
+!data/.gitkeep
+downloads/
+music/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+htmlcov/
+.coverage
+coverage.xml
+
+# --- OS & editors ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+.claude/
